@@ -24,3 +24,6 @@ cabal.project.local~
 
 *.jpg
 *.txt
+
+# Nix stuff
+.direnv/
